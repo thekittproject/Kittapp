@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "1.2026.6.47",
+  "version": "1.2026.6.48",
   "channel": "stable",
-  "packageUrl": "https://api.github.com/repos/ALGUMApessoaNAterra/Kittapp/releases/assets/908830992",
-  "length": 56027818,
-  "sha256": "F7ACE1D9C491B9201CED6C00D619DA3ADB56E3DCF9D08E3E32A7F7448FFAFE99",
-  "signature": "AdJMnx4jvfm6XcvgDJI0WsdUAdGFobMri57s6aGxMHS7ILF41d77I57i9ZpCnaxr/xNf9uGcWpoyE8bZP3yrCVIUAK/YFn/yivD3uLLn53A5sj/djCENW/KC/QQyzFv8qSusDxMuaknNNbfyOx+YFzN0J4bYW1aLU8T6eDO+wvHRCyfQ",
-  "releaseNotes": "- O Kitt agora é distribuído pelo repositório público Kittapp no GitHub. O Windows recebe o instalador `KittSetup.exe` e o Android recebe o APK. O código do app não faz parte dessas versões.\r\n- No Windows, o próprio Kitt procura atualizações e baixa o novo `KittSetup.exe`. Antes de usar o arquivo, ele confere o tamanho e o SHA-256 no manifesto assinado. Ao fechar o Kitt, o instalador troca os arquivos e abre o app de novo. A instalação continua por usuário e não pede administrador.\r\n- Toda a IA na nuvem foi removida, incluindo OpenRouter, OpenAI, Anthropic, Google e outras. As conversas ficam no modelo local, no Ollama ou LM Studio deste computador ou no Android pareado. Chaves de nuvem salvas por versões anteriores são apagadas.\r\n- O recurso de flags do Windows (ViVe) foi removido.\r\n- O Homelab foi removido no Windows e no Android, incluindo o portal de arquivos, o relay de sincronização e o perfil do servidor. A senha guardada é apagada. O pareamento do Android com o PC pela rede local continua, assim como os pacotes `.kittpack` e `.kittsync`.\r\n- Pacotes ZIP e MSIX fora da Microsoft Store deixaram de ser distribuídos. A versão da Store continua sendo atualizada pela própria Store.",
-  "notesSignature": "ARr5CE2iMm07vABgtJ+mMl5o8FgIGl8lT9PouYEqFzaz/AsVYqtWtKx4aLiN+qNAD32dPbEmlLcMX/6sgslazKLvAAAI3AaTY3kL3XKn3apcsVQe7yIPfGVDEDHVqRjxwK5pwKJsikoRnehKgFW6jYhFf+o5B42Ovq4udO6UqR05JhPk"
+  "packageUrl": "https://api.github.com/repos/ALGUMApessoaNAterra/Kittapp/releases/assets/910784594",
+  "length": 56027306,
+  "sha256": "5ACBFE6F3821829350F0A66FCD7876F93288ED8AF8FC96D27396D0E335866BD8",
+  "signature": "AAqxVjOw5zNq9tfkqOwSN39hu8JQiZZKFQPJvt97nMGQB4ynyiOsVi9F/kChlplEK2Dhjj4ht0cE8fpBtVorsUueANkrI9RVeztgfVZ/ntCdk7mXii9WuRRwtol/1E6+pwRh/CFnNxRw5OwlZMRlhcvs16seLQ/qgEyOuhJCC6Gks+kj",
+  "releaseNotes": "## Project Kitt 1.2026.006.48\n\n- Em Configurações > Sobre e atualizações, o campo \"Token de leitura do GitHub\" foi removido. O Kittapp é público e as atualizações não usam token. Um token salvo por versões anteriores é apagado.\n- Em Agendados, os três modelos (Briefing matinal, Resumo do projeto e Personalizado) ficam numa linha só, sem o espaço vazio deixado pelo Homelab.\n\n### Instalar\n\nBaixe `KittSetup-1.2026.006.48.exe` e abra. A instalação é por usuário e não pede administrador. Se o Windows SmartScreen avisar, clique em \"Mais informações\" e depois em \"Executar assim mesmo\".\n\nQuem já tem a 1.2026.006.47 recebe esta versão pelo próprio Kitt.\n",
+  "notesSignature": "AOUIDpay1AzxZ54M8YhTC7xfta1zpiav83lniRmvj1sX+3HL4+Pui+bNHusU1QY7wHVdP8N/SQBiVA/IHsZFwU6oAGAR1UKanL4TBo8Cf4MF4admYATj2kDvmObwYne2v2S9SRtXTeW/G2YDbwJq2vCHy3UsRAiBbsdAij8JFSuHEOze"
 }
