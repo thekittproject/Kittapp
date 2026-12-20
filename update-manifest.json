@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "1.2026.6.48",
+  "version": "2027.0.0.1",
   "channel": "stable",
-  "packageUrl": "https://api.github.com/repos/ALGUMApessoaNAterra/Kittapp/releases/assets/910784594",
-  "length": 56027306,
-  "sha256": "5ACBFE6F3821829350F0A66FCD7876F93288ED8AF8FC96D27396D0E335866BD8",
-  "signature": "AAqxVjOw5zNq9tfkqOwSN39hu8JQiZZKFQPJvt97nMGQB4ynyiOsVi9F/kChlplEK2Dhjj4ht0cE8fpBtVorsUueANkrI9RVeztgfVZ/ntCdk7mXii9WuRRwtol/1E6+pwRh/CFnNxRw5OwlZMRlhcvs16seLQ/qgEyOuhJCC6Gks+kj",
-  "releaseNotes": "## Project Kitt 1.2026.006.48\n\n- Em Configurações > Sobre e atualizações, o campo \"Token de leitura do GitHub\" foi removido. O Kittapp é público e as atualizações não usam token. Um token salvo por versões anteriores é apagado.\n- Em Agendados, os três modelos (Briefing matinal, Resumo do projeto e Personalizado) ficam numa linha só, sem o espaço vazio deixado pelo Homelab.\n\n### Instalar\n\nBaixe `KittSetup-1.2026.006.48.exe` e abra. A instalação é por usuário e não pede administrador. Se o Windows SmartScreen avisar, clique em \"Mais informações\" e depois em \"Executar assim mesmo\".\n\nQuem já tem a 1.2026.006.47 recebe esta versão pelo próprio Kitt.\n",
-  "notesSignature": "AOUIDpay1AzxZ54M8YhTC7xfta1zpiav83lniRmvj1sX+3HL4+Pui+bNHusU1QY7wHVdP8N/SQBiVA/IHsZFwU6oAGAR1UKanL4TBo8Cf4MF4admYATj2kDvmObwYne2v2S9SRtXTeW/G2YDbwJq2vCHy3UsRAiBbsdAij8JFSuHEOze"
+  "packageUrl": "https://api.github.com/repos/ALGUMApessoaNAterra/Kittapp/releases/assets/912826690",
+  "length": 56027816,
+  "sha256": "CEF8521B60A7A9253FA6B384B571412DA97CE03772C09BDF205CDC76285F924A",
+  "signature": "AAK8Tv5uXBOuZhtrDBeB8gMQOkaimBbIfjbe/8dLTfHM6o+JPwpPlXmnqurs6nZWS0WKnSMicdRCJPwIZDyuWHFXAWzH8KV9dNQ2Ys0YEVp9cMonECHr9u0xmD5lUlfxyVAZtOdSv/QFlSrdGlu2cEgFzaaQdauaJSqxb3WrnjOgyfUm",
+  "releaseNotes": "Nova numeração 2027, internet sempre ligada e permissões por padrão.",
+  "notesSignature": "AVCN2M8F/5g6D4y215N8Gl+gpOFqT36WvNQO5TRqjdBQcpavHRLGMKwbZTWUoJeGSsPY48tcV5F9YWalCBzYN/RWAWd5rUHvK0ECUO2QhYdWpVDlxk0odnR571MKkj/Ec0jDLxe7fNi7CRaSUWtLVgRkCtuXNiznBEu8Tah9V2CrtSGy"
 }
