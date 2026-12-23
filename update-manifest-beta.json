@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "version": "2027.1.0.3",
+  "channel": "beta",
+  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/927725815",
+  "length": 39086248,
+  "sha256": "5BE320452F4ACEB4BB8A05F9D1F62875B555DBDAA0DBF851100DB833BB0096A0",
+  "signature": "AU4pQ84jCioDLXBD/1gOpwYc/kGG0hlFubzfScqLMXqaZ0ki9XPS2FXrhaXBscUHpAABHsHyXmdz44rY7zRfcgA7AJKRx5tGSMVZ6dflRrLQcGXEywxB4hywZplQBkrFpVi1GkdpBkZuehsuB7057gPxkhjZTIRAA7gbCCS6Gc2eP8mE",
+  "releaseNotes": "Primeira beta: cérebro de 1,36 bilhão de parâmetros, estudo em dupla com o celular e o Pintor do Kitt.",
+  "notesSignature": "Aclv6Qyszt6Lx2wS11lMXZ3SRfsKWqUZ4Bke1srdI2r1YIYAsf0i4XU2QiCRe+oPhq7DhqSnH68VMRgeM7uFy7JhAJ0iq8SpHpG8gIEJFKbFkLo0dMzOiCqcATKe6+nfALNEMtXlfnFsGd6alkTEGU87faMZORAHILVVeDgyfY3XsTof"
+}
