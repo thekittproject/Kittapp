@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "2027.0.0.1",
+  "version": "2027.0.0.2",
   "channel": "stable",
-  "packageUrl": "https://api.github.com/repos/ALGUMApessoaNAterra/Kittapp/releases/assets/912826690",
-  "length": 56027816,
-  "sha256": "CEF8521B60A7A9253FA6B384B571412DA97CE03772C09BDF205CDC76285F924A",
-  "signature": "AAK8Tv5uXBOuZhtrDBeB8gMQOkaimBbIfjbe/8dLTfHM6o+JPwpPlXmnqurs6nZWS0WKnSMicdRCJPwIZDyuWHFXAWzH8KV9dNQ2Ys0YEVp9cMonECHr9u0xmD5lUlfxyVAZtOdSv/QFlSrdGlu2cEgFzaaQdauaJSqxb3WrnjOgyfUm",
-  "releaseNotes": "Nova numeração 2027, internet sempre ligada e permissões por padrão.",
-  "notesSignature": "AVCN2M8F/5g6D4y215N8Gl+gpOFqT36WvNQO5TRqjdBQcpavHRLGMKwbZTWUoJeGSsPY48tcV5F9YWalCBzYN/RWAWd5rUHvK0ECUO2QhYdWpVDlxk0odnR571MKkj/Ec0jDLxe7fNi7CRaSUWtLVgRkCtuXNiznBEu8Tah9V2CrtSGy"
+  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/924872178",
+  "length": 82946728,
+  "sha256": "21D418F185FBF44E614DCA7B6B7EA5F856BD8DC24DEF5F1C1453798F522086AC",
+  "signature": "Aaa2EEW2TEBoK92kmKu/YPCJQqUDr+7SYF2zRu7qN3WCW/R7hpqS/cNfj+fRFAGpFKHL/hQto5oslYLlVar6pHu5AQ3SY5NGEa7/VYNutxh951WiFz5ZEOMz+oJFlWInZYrh2qjvuY6SzdEHNA73HeY8B+onxofNiDuiSWWmmWoK9Pm0",
+  "releaseNotes": "A IA agora é só a do Kitt: cérebro próprio, que aprende com o uso, e a Wikipédia guardada no computador.",
+  "notesSignature": "Abs7JJa1YRt5gq7LO/s766lhnX4ZSLQ++RdA2wNxy+Zf2R96imjrdo/9F7k3zemeMYCWD+0cRjHvLQ41/HluLn+wAJg7+XAhYO33z9Qh4W0UpG9bfNOv+44crBgJANy5ClrERawG14sdMZg4puZhnls7FMVcC6OcG8k/Olpg+CiWVGud"
 }
