@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "2027.1.0.5",
+  "version": "2027.1.0.6",
   "channel": "beta",
-  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/929506001",
-  "length": 39069864,
-  "sha256": "5BF7A6BE0FB32DDEC6E857140D21A0953D26DC7E0ABFA9A2BEEF8E68F5F01AEB",
-  "signature": "AAje7k3+mQMm+BvH/zNQRvCHAANdkJxnBtwISWQ/FpZ1U4LswntGLbRy04u0V6VaOzSzwlb+/O/F0eu+eWQ9HPrDAS/JQiyQEgo8pwK9tPky3TdSxqxb4AeJ2J/Mm+s5DzUYHtOyb3VRM474rVQVNoFNuj6EX5Npvu8cxfP49tvRd1op",
-  "releaseNotes": "O Kitt faz de verdade o que diz (clima, notícias, telas e tema), lembretes chegam na hora e o tema claro foi consertado.",
-  "notesSignature": "AOKiGLTFotwz+WMkdXoe6x+bf4/DaT6n0ZIKIXKshWWyy7s2tC1ygxxrJLXZzuiYbjtSkVD6JN6lfkEiFweudZXQAMRuQNoIuq8Puqno37uat2ifEejcXCcTqFm8c6wnnmOm9WpjgXptPWlnvi8mL8xsj7aBvJkZ7/3NeslLWqi5Mcj1"
+  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/930004024",
+  "length": 39071912,
+  "sha256": "D4EB132A422AE5D7D39297AFF29B9DB7E613D8A9A4F188B7B34A8D863F5FDC04",
+  "signature": "AeiDgonsDtnUeXUUFmuK+WH1VyWtjDacSDOG7AeKdfGDhfy9YmF/11caH5pIryeeiRfP2xKQidqdKEgPltYVW+4qAOd7XP4Jy0ggmp5ehw1/MZrzJ8dQoiSj/8m7hz2GxYRzrUnS8E3en+z4psjGyXzEK8joBeEVmbk3N274BTmJuTu3",
+  "releaseNotes": "O Kitt entende pedidos sem acento, o pacote é conferido com regras novas e os documentos de privacidade foram atualizados.",
+  "notesSignature": "AanekPNuWGoTuJRTAPXRw3yfs4WJYyK2UwsgMoVuSa2Ch580CrPME+swfgLMhvGkkbIllyN5CcanjD/JBc4m/AB8ASj1CCAn8yCjrKNuXCAu7mmCtLAJrXxT2+YsFEkL5PGIhQzmfbmF4W5Qf4PXD0eKZGNazmkNt3+FTzqHiNdGyS1m"
 }
