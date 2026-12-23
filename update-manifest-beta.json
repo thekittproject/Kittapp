@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "2027.1.0.4",
+  "version": "2027.1.0.5",
   "channel": "beta",
-  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/928940799",
-  "length": 39097512,
-  "sha256": "55EF2644B5A1CC3FC0D1F461A2E6C411F14F180EBF5F9465259F258A8DBC4C85",
-  "signature": "AG08ePc63+f37wvTBIWRxV9JAcgz5NRwANDVLGsWj942NuybSuGkvWuOazRFQRts+l12pXVJyxrl1P4vQTMvObs8AQHfaKJFV1s/R6ASYiUKxxpQ7zY5dRmb+Wx/T7r9f7yZXGpUMYFGU/QvMR3hfBUFMjy6LAzU/3E/1BTLOWELFGYO",
-  "releaseNotes": "Lembretes de verdade em Agendados, com aviso na hora; o texto e a hora vêm das suas palavras.",
-  "notesSignature": "AadBl6FFBgF0fx2P3DwuKF811QUbNPtukmoy/F1neabtCvVAG5oz6H1F179LLqAA3YZIIDi2PbdJpOhMr7qHZnzCAcbchUV8QFIY5kpO9KNuUAVjfRh0Sk8rx1vubdDrWubHbWDS2fGz+1avwOHubj5Jlx+ZjUViaDq3eweIAzyvT4kK"
+  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/929506001",
+  "length": 39069864,
+  "sha256": "5BF7A6BE0FB32DDEC6E857140D21A0953D26DC7E0ABFA9A2BEEF8E68F5F01AEB",
+  "signature": "AAje7k3+mQMm+BvH/zNQRvCHAANdkJxnBtwISWQ/FpZ1U4LswntGLbRy04u0V6VaOzSzwlb+/O/F0eu+eWQ9HPrDAS/JQiyQEgo8pwK9tPky3TdSxqxb4AeJ2J/Mm+s5DzUYHtOyb3VRM474rVQVNoFNuj6EX5Npvu8cxfP49tvRd1op",
+  "releaseNotes": "O Kitt faz de verdade o que diz (clima, notícias, telas e tema), lembretes chegam na hora e o tema claro foi consertado.",
+  "notesSignature": "AOKiGLTFotwz+WMkdXoe6x+bf4/DaT6n0ZIKIXKshWWyy7s2tC1ygxxrJLXZzuiYbjtSkVD6JN6lfkEiFweudZXQAMRuQNoIuq8Puqno37uat2ifEejcXCcTqFm8c6wnnmOm9WpjgXptPWlnvi8mL8xsj7aBvJkZ7/3NeslLWqi5Mcj1"
 }
