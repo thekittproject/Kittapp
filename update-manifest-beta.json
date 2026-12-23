@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "2027.1.0.6",
+  "version": "2027.1.0.7",
   "channel": "beta",
-  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/930004024",
-  "length": 39071912,
-  "sha256": "D4EB132A422AE5D7D39297AFF29B9DB7E613D8A9A4F188B7B34A8D863F5FDC04",
-  "signature": "AeiDgonsDtnUeXUUFmuK+WH1VyWtjDacSDOG7AeKdfGDhfy9YmF/11caH5pIryeeiRfP2xKQidqdKEgPltYVW+4qAOd7XP4Jy0ggmp5ehw1/MZrzJ8dQoiSj/8m7hz2GxYRzrUnS8E3en+z4psjGyXzEK8joBeEVmbk3N274BTmJuTu3",
-  "releaseNotes": "O Kitt entende pedidos sem acento, o pacote é conferido com regras novas e os documentos de privacidade foram atualizados.",
-  "notesSignature": "AanekPNuWGoTuJRTAPXRw3yfs4WJYyK2UwsgMoVuSa2Ch580CrPME+swfgLMhvGkkbIllyN5CcanjD/JBc4m/AB8ASj1CCAn8yCjrKNuXCAu7mmCtLAJrXxT2+YsFEkL5PGIhQzmfbmF4W5Qf4PXD0eKZGNazmkNt3+FTzqHiNdGyS1m"
+  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/930671226",
+  "length": 39072936,
+  "sha256": "92D24E4FF9AC7400666C4E4FC40A8686AFDB0FA29D93356F535786A294D8A9EE",
+  "signature": "ANXyI3b0rqllCbSTRZtHoTSPtN/jTOrOosPTljOmkgohLSlT33mAa9SSaWzx38lXJGggHeFL13L1W66YhzQ843m1AOjfL9qY1FSs6eJqo/tev+rhdjW0vFeqJmRhpCDWxGGhWeChcsNekvYcHn4Vr7mbN1IOOIwRe9PzWrzIN6ckmw56",
+  "releaseNotes": "Previsão de amanhã de verdade, a cidade certa mesmo com o dia na frase, notícias mais bem separadas e a tela Recursos atualizada.",
+  "notesSignature": "AP4NCyPTPM/Zvt9Rjk/tJTSM29Thh4789Gxv9EbGG07U4X4ABYqa9qvOim+0xko0IaQgbp4nc5M0K8fDDo8tKuyyAdjVc6ePq03lSeKP5LpcwKXABHxSFFHRClTzuPfIs+sBowPaWGJJG2QrDwAKJPAl3zk1sBjJO6XRpF/VO5hvwqCb"
 }
