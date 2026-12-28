@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "2027.0.0.40",
+  "version": "2027.0.0.43",
   "channel": "stable",
-  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/955517421",
-  "length": 55360682,
-  "sha256": "F2DD26AF179EFFE25C6767E46A82515FE44196B667F4ED343641CBFB46907DE6",
-  "signature": "AOIb9jUNtD0weZ7v6BPh8i/25rVirG/kXaJrLrBgYrrGhkbcIHZGkbNRu5V28xKkWgmVe7pLOAWW9oRg/HRolRR2AT51B7R4NW2p24qyiP+zaXonhfhTZFG1P6OmpWcFvtSQlv5bGQBP3RgFZpO1BVeW4c9ESOg5XkhF52dxZsieZ1XJ",
-  "releaseNotes": "Estável com tudo o que foi testado nas betas: o Kitt faz de verdade o que diz, voz própria, QR Code para parear e a interface redesenhada.",
-  "notesSignature": "ANSWPB4ZcA5Ut99Krel/AnfPFP8pr2H7xA3CGX5jeeoUI31QJrkplt0UvrPnQtf+QA2hMS3V6xVUnZEQ9hMBnIEiAShSQZAgikUYOi2h3LZDNvKmP5ygStjmXC9EqiZpEifk6ghbWtpGag96or2EGCDG4xJYPsZwrvfvDy3rXxkAHW4S"
+  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/956301968",
+  "length": 55371434,
+  "sha256": "AC97488E79D44379259BB59835E35673CE68CEC138691DFA9AD4F1560CEF5A02",
+  "signature": "Ac/Mn0Tz8tYMbjiMt2bpMt35kTffJWR49B49CLDnpKFuw1bu90mkixcduMY8fzo8Fm7PXhfgmdZT2aZ4jML7PbY6AVT5XOMTHODjMgQHwb59VYYS+zmV30tGGNe+RAMVaQrnhwDyFb19PvYLonSlEdWp9G5N1ptmnStdVMyOBNFz5yhN",
+  "releaseNotes": "Estável com o que foi testado nas betas 0.41 a 0.43: Descobrir igual ao do Android, com a cor da capa nos cartões e no leitor, resumos mais limpos e aviso claro quando a cidade da previsão está errada.",
+  "notesSignature": "AFOcPms1yT9EwYeEO686340/72/RX4sKcVZ1aG+Nula7gb8+8ok+V9QibavtQEhSqh92JHZMetvRcPp6g/VheyYXAUyGe7n6H121/ty0A0ESaQkFJD/Lk3PrTRuCT5S/vQz7s6Buj1v28WaBJxVMRMthB3EFIYbVkKQj4HBRxh9UXLdg"
 }
