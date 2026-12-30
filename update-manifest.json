@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "2027.0.0.68",
+  "version": "2027.0.0.73",
   "channel": "stable",
-  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/972712294",
-  "length": 55386794,
-  "sha256": "B9B5D47BE7FF114DF7B9D6E1DD891FB8ACA9613A557799F809FB18D0710C8FFC",
-  "signature": "AFKyhx07pFEMbi9yF4shXUWl4w8MoX8T4nAZWpsaq3y1J4BLIoUERj/Bc8r7jQyMslsLNoGUma4xC+x6cV7sduzfAbDLETD7TJS5obVf7Ct3N8WlTjNBDO/mLtobgoJTMHMFusTj7l1OIVub7DpxaFkdAElQi5i+9WNOeDWQc1MihmOm",
-  "releaseNotes": "Estável com o que foi testado nas betas 0.44 a 0.68: Descobrir igual no PC, no celular e no DeX, notícias mais limpas (sem telejornais, legendas de foto nem frases soltas no resumo), resumo com no máximo duas linhas por seção, Início com Recentes, Biblioteca, clima conferido ao salvar a cidade e Configurações mais simples.",
-  "notesSignature": "AY59w/xHim8aLnyE2/1ygDFPUZTHQJqAS0cjgAoLhbj+rzstLrdE/igBrJzcxraFvbR2iQL3TYoABOJs32vH+C8yALJ34X2AIEqk0NGb1LahFsM1r3un2Ir6ooCuLVFO1epB4sUh95GXL6h/f/ztzJ1Y+fA843dAvX7cAZaK27IYPoK3"
+  "packageUrl": "https://api.github.com/repos/thekittproject/Kittapp/releases/assets/973982643",
+  "length": 55412906,
+  "sha256": "40017870EA0A0B15F1DA7224D5FC62FB127391C0B31858A9ED0F87AAD5FF13F9",
+  "signature": "AIHw/PyEgAwOH687Dd7b5xZ0QniCm2RTOdXrV4NOU6CGtkjuarFKc5/xF2Aob0rNdSghcZLMebmpJ5BOQapcXF11ADlPbMoYWaSewnUDew8oB6q74rVrkCrOLzWCC9UOYGx+JomF2OVJrkMc+2kFiUS/pSkeyjg4WY9iSjy6hnlwT6vk",
+  "releaseNotes": "Estável com o que foi testado nas betas 0.69 a 0.73: página do clima nova, aberta pelo card do clima, com céu desenhado pelo Kitt, resumo do dia, próximas horas, ontem, hoje e mais nove dias, e cartões de UV, sol, sensação, umidade, vento, pressão e a melhor hora para sair.",
+  "notesSignature": "AcWn4ZHmvER41fN/VF9xjegPmNZAvI7J0+VfY4BOe7rEVVyvo6yADBpcdETxGzIFS1S0xNZrkS8A8qqw+NOSF0WHAP4V17dUPhnobvT79huOlfJ7wvV6X4MFAoPEkIVxuB8lxII6zzf2Se8JFBaiqpHdKPXwPgBgq0H7lgVKlZQEgVc7"
 }
